@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List Modern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      <div class="header">
+        <h1>To-Do List</h1>
+        <p>Kelola tugas harianmu dengan tampilan yang bersih dan modern.</p>
+      </div>
+
+      <form class="todo-form" id="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Tambahkan tugas baru..."
+          autocomplete="off"
+        />
+        <button type="submit">Tambah</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="active">Aktif</button>
+        <button class="filter-btn" data-filter="completed">Selesai</button>
+      </div>
+
+      <ul class="todo-list" id="todo-list"></ul>
+
+      <div class="footer">
+        <span id="task-count">0 tugas</span>
+        <button id="clear-completed">Hapus yang selesai</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
